@@ -1,6 +1,7 @@
-# Getting Started with Create React App
+# Snooker Track
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This is a website for tracking snooker games with any number of players. Almost entirely vibe coded in about an hour so the code is honestly terrible but it does function. Hosted on GitHub pages: [https://baronkiko.github.io/SnookerTrack/](https://baronkiko.github.io/SnookerTrack/)
+
 
 ## Available Scripts
 
@@ -28,6 +29,10 @@ The build is minified and the filenames include the hashes.\
 Your app is ready to be deployed!
 
 See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+
+### `npm run deploy -- -m "Deploy Message"`
+
+Deploys an update to GitHub pages
 
 ### `npm run eject`
 
