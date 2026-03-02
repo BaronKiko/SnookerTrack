@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/SnookerTrack/static/css/main.2f7bde1f.css",
+    "main.js": "/SnookerTrack/static/js/main.af83fbf7.js",
+    "static/js/453.f1d12d51.chunk.js": "/SnookerTrack/static/js/453.f1d12d51.chunk.js",
+    "index.html": "/SnookerTrack/index.html",
+    "main.2f7bde1f.css.map": "/SnookerTrack/static/css/main.2f7bde1f.css.map",
+    "main.af83fbf7.js.map": "/SnookerTrack/static/js/main.af83fbf7.js.map",
+    "453.f1d12d51.chunk.js.map": "/SnookerTrack/static/js/453.f1d12d51.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2f7bde1f.css",
+    "static/js/main.af83fbf7.js"
+  ]
+}
